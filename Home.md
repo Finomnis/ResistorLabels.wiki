@@ -8,7 +8,7 @@ If the label comes out misaligned like this: [<a href="https://github.com/Finomn
   - Go to "Settings" and select the printer in question (e.g., Brother HL-L3230CDW).
   - Click on "Printer Properties": [<a href="https://github.com/Finomnis/ResistorLabels/blob/main/images/001.png"><img src="https://github.com/Finomnis/ResistorLabels/blob/main/images/001.png" width="50"></a>](001.png)
   - In the "Printer Properties" window, check the "Driver".
-  - If it says "Microsoft IPP Class Driver" [<a href="images\002.png"><img src="https://github.com/Finomnis/ResistorLabels/blob/main/images/002.png" width="50"></a>](002.png), this will cause misalignment issues when printing labels.
+  - If it says "Microsoft IPP Class Driver" [<a href="https://github.com/Finomnis/ResistorLabels/blob/main/images/002.png"><img src="https://github.com/Finomnis/ResistorLabels/blob/main/images/002.png" width="50"></a>](002.png), this will cause misalignment issues when printing labels.
 
 - **Update the Vendor's Driver:**
   - Go to the vendor's website to download and install the actual printer driver.
